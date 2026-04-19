@@ -1,0 +1,14 @@
+# Compiled files
+*.class
+out/
+
+# IntelliJ project files
+.idea/
+*.iml
+
+# Database
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
